@@ -1,0 +1,45 @@
+/* ============================================================================
+   CITY WALK KENYA LTD — The Mall, Westlands (Round 1 rebuild, 2026-12-23)
+   Archetype: F8 · T1 Shelf & Story (archetype.css). This sheet re-sets the
+   FULL token set with City Walk's own values + pairing (SYSTEM.md §6).
+   Theme: MATCH per Sentinel — wine/burgundy is sector-true for footwear &
+   lifestyle retail; the found #7b2d43 is kept and deepened, with warm
+   leather tones and an antique-brass accent.
+   ========================================================================== */
+:root{
+  --ink:#2a1a1e;
+  --ink-soft:#4a3238;
+  --muted:#77616a;
+  --brand:#7b2d43;          /* City Walk wine — theme MATCH, kept */
+  --brand-dark:#571d2d;
+  --brand-ink:#ffffff;
+  --accent:#a3762a;         /* antique brass */
+  --accent-ink:#ffffff;
+  --bg:#fffaf6;
+  --surface:#ffffff;
+  --alt:#f8f1f3;            /* wine-tinted cream (the demo's original alt) */
+  --line:#e7d6da;
+  --font-display:"Fraunces",Georgia,serif;
+  --font-body:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --radius:10px;
+  --radius-lg:16px;
+  --hero-bg:#3d1424;        /* deep wine */
+  --hero-ink:#fbf3ec;
+  --footer-bg:#2e0f1b;
+  --footer-ink:#f0dcd2;
+}
+
+/* Hero headline: the founding year carries the brass italic */
+.hero h1 em{font-style:italic;color:#e6bc77}
+
+/* The delivery card in the range grid: wine field, cream text */
+.card--offer{background:var(--brand);border-color:var(--brand-dark);
+  border-bottom-color:var(--brand-dark);color:var(--brand-ink)}
+.card--offer h3{color:var(--brand-ink)}
+.card--offer p{color:var(--brand-ink);opacity:.92}
+.card--offer .btn{background:var(--bg);border-color:var(--bg);color:var(--brand-dark)}
+.card--offer .btn:hover{background:var(--alt)}
+
+/* About pull-quote: City Walk's own words, shelf-ruled */
+.own-words{border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1rem;
+  font-family:var(--font-display);font-size:1.2rem;color:var(--brand-dark)}
